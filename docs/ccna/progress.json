@@ -1,0 +1,160 @@
+{
+  "schema_version": 1,
+  "exam": "200-301 CCNA v1.1",
+  "target_exam_date": "2027-01-26",
+  "baseline": {
+    "date": "2026-12-02",
+    "date_inferred": true,
+    "correct": 15,
+    "total": 24,
+    "weighted_percent": 60,
+    "domains": [
+      [
+        "Network Fundamentals",
+        2,
+        4,
+        20
+      ],
+      [
+        "Network Access",
+        3,
+        4,
+        20
+      ],
+      [
+        "IP Connectivity",
+        2,
+        4,
+        25
+      ],
+      [
+        "IP Services",
+        2,
+        4,
+        10
+      ],
+      [
+        "Security Fundamentals",
+        2,
+        4,
+        15
+      ],
+      [
+        "Automation and Programmability",
+        4,
+        4,
+        10
+      ]
+    ],
+    "source": "CCNA Study Strategy",
+    "limitations": "Small informal diagnostic; one question included its answer."
+  },
+  "sessions": [
+    {
+      "week": 1,
+      "day": 1,
+      "date": "2026-12-05",
+      "status": "reported_completed",
+      "source": "Earlier conversation summary; original transcript unavailable",
+      "verification": "provisional",
+      "assessments": [
+        {
+          "type": "initial",
+          "topic": "Ethernet, switching and ARP",
+          "correct": 1,
+          "partial": 2,
+          "incorrect": 2,
+          "total": 5,
+          "percent": 20
+        }
+      ],
+      "duration_minutes": null
+    },
+    {
+      "week": 1,
+      "day": 2,
+      "date": "2026-12-06",
+      "status": "in_progress",
+      "blocks_planned": 6,
+      "blocks_completed": 4,
+      "source": "User-provided Day 2 results in conversation",
+      "assessments": [
+        {
+          "type": "retention",
+          "percent": 80,
+          "correct": null,
+          "total": null
+        },
+        {
+          "type": "remediation",
+          "topic": "ARP",
+          "percent": 100,
+          "correct": null,
+          "total": null
+        },
+        {
+          "type": "practice",
+          "topic": "Subnetting",
+          "percent": 70,
+          "correct": null,
+          "total": null
+        },
+        {
+          "type": "knowledge_check",
+          "topic": "Network components and architectures",
+          "percent": 90,
+          "correct": 9,
+          "total": 10,
+          "first_attempt": true,
+          "competencies": [
+            {
+              "topic": "Routers and Layer 2/3 switches",
+              "result": "correct"
+            },
+            {
+              "topic": "Next-generation firewalls and IPS",
+              "result": "correct"
+            },
+            {
+              "topic": "Wireless access points and controllers",
+              "result": "correct"
+            },
+            {
+              "topic": "Endpoints, servers and PoE",
+              "result": "correct"
+            },
+            {
+              "topic": "Three-tier architecture",
+              "result": "correct"
+            },
+            {
+              "topic": "Two-tier architecture",
+              "result": "review"
+            },
+            {
+              "topic": "Spine-leaf architecture",
+              "result": "correct"
+            },
+            {
+              "topic": "WAN architecture",
+              "result": "correct"
+            },
+            {
+              "topic": "SOHO architecture",
+              "result": "correct"
+            },
+            {
+              "topic": "On-premises and cloud architectures",
+              "result": "correct"
+            }
+          ]
+        }
+      ],
+      "pending": [
+        "Packet Tracer lab",
+        "Cumulative assessment"
+      ],
+      "duration_minutes": null
+    }
+  ]
+}
