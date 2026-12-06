@@ -248,7 +248,13 @@
           "Independent CLI configuration",
           "Knowledge assessment"
         ]
-      }
+      },
+      "elapsed_duration_minutes": 210,
+      "elapsed_duration_estimated": true,
+      "session_start_local": "07:30",
+      "session_end_local": "11:00",
+      "session_timezone": "America/Chicago",
+      "duration_notes": "Approximate elapsed session window based on learner-recalled start time and time of record update, not a verified assessment finish time. Includes breaks, progress tracking setup and record updates. Active study duration remains unknown."
     }
   ]
 }
