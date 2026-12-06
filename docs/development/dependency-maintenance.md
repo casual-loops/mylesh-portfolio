@@ -11,7 +11,7 @@ Dependabot groups compatible npm minor and patch **version** updates for review.
 ## Local update procedure
 
 1. Start from a clean, up-to-date `main` checkout and create a dedicated maintenance branch. Check `git status`, branch tracking, and active PRs. Keep feature/data-model changes out.
-2. Use supported Node.js 24 and the npm version bundled with that runtime. Confirm with `node --version` and `npm --version`.
+2. Use supported Node.js 24 and npm 12.2.1, matching the npm version explicitly pinned in the GitHub Actions validation workflow. Confirm local toolchain versions with `node --version` and `npm --version`. Coordinate future npm version updates between local development environments and CI.
 3. Inspect `package.json`, `package-lock.json`, `npm outdated`, `npm audit` and relevant upstream advisories. Assess Next.js advisories against the **resolved** version in the lockfile.
 4. Apply intentional compatible changes with npm. Review major upgrades separately; never run `npm audit fix --force` as routine remediation.
 5. Commit `package.json` and `package-lock.json` together whenever package resolutions change. Do not edit lockfile resolutions by hand.
