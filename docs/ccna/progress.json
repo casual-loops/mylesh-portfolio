@@ -74,30 +74,35 @@
       "week": 1,
       "day": 2,
       "date": "2026-12-06",
-      "status": "in_progress",
+      "status": "completed",
       "blocks_planned": 6,
-      "blocks_completed": 4,
-      "source": "User-provided Day 2 results in conversation",
+      "blocks_completed": 6,
+      "source": "Day 2 study conversation and recorded assessment responses",
       "assessments": [
         {
           "type": "retention",
           "percent": 80,
-          "correct": null,
-          "total": null
+          "correct": 4,
+          "total": 5,
+          "notes": "Reported retention score includes an accepted response revision; strict first-attempt count not independently verified."
         },
         {
           "type": "remediation",
           "topic": "ARP",
           "percent": 100,
-          "correct": null,
-          "total": null
+          "correct": 5,
+          "total": 5,
+          "first_attempt": true,
+          "notes": "Five targeted independent practice questions; not a standardized readiness measure."
         },
         {
           "type": "practice",
           "topic": "Subnetting",
-          "percent": 70,
-          "correct": null,
-          "total": null
+          "percent": 60,
+          "correct": 6,
+          "total": 10,
+          "first_attempt": true,
+          "notes": "Corrected prior reported 70% to 60% after reviewing first-attempt responses. Errors involved distinguishing network, broadcast and last usable host addresses, and arithmetic in subnet sizing. Final four consecutive correct responses before the subnet sizing error; last question correct."
         },
         {
           "type": "knowledge_check",
@@ -106,13 +111,144 @@
           "correct": 9,
           "total": 10,
           "first_attempt": true
+        },
+        {
+          "type": "cumulative",
+          "topic": "Week 1 network fundamentals and introductory routing",
+          "correct": 18,
+          "total": 20,
+          "percent": 90,
+          "first_attempt": true,
+          "target_percent": 80,
+          "revised_result": {
+            "correct": 19,
+            "total": 20,
+            "percent": 95,
+            "revised_responses": 1
+          },
+          "domains": [
+            {
+              "topic": "Subnetting",
+              "correct": 3,
+              "total": 3,
+              "first_attempt_correct": 3
+            },
+            {
+              "topic": "Ethernet and switching",
+              "correct": 3,
+              "total": 3,
+              "first_attempt_correct": 3
+            },
+            {
+              "topic": "ARP resolution",
+              "correct": 1,
+              "total": 2,
+              "first_attempt_correct": 1
+            },
+            {
+              "topic": "Routing fundamentals",
+              "correct": 2,
+              "total": 2,
+              "first_attempt_correct": 2
+            },
+            {
+              "topic": "Packet encapsulation",
+              "correct": 1,
+              "total": 1,
+              "first_attempt_correct": 1
+            },
+            {
+              "topic": "Network components",
+              "correct": 3,
+              "total": 3,
+              "first_attempt_correct": 3
+            },
+            {
+              "topic": "Network architectures",
+              "correct": 3,
+              "total": 3,
+              "first_attempt_correct": 2
+            },
+            {
+              "topic": "Cisco IOS commands",
+              "correct": 2,
+              "total": 2,
+              "first_attempt_correct": 2
+            },
+            {
+              "topic": "Connectivity troubleshooting",
+              "correct": 1,
+              "total": 1,
+              "first_attempt_correct": 1
+            }
+          ],
+          "duration_minutes": null,
+          "planned_duration_minutes": 20,
+          "notes": "Original practice assessment. One response revised before feedback; remaining error involved remote destination and cached gateway MAC. Familiar scenarios and small samples limit readiness inference."
         }
       ],
-      "pending": [
-        "Packet Tracer lab",
-        "Cumulative assessment"
+      "pending": [],
+      "duration_minutes": null,
+      "labs": [
+        {
+          "id": "Lab02",
+          "title": "IPv4 Inter-Network Connectivity",
+          "status": "exercises_completed",
+          "independence": "guided",
+          "planned_duration_minutes": 45,
+          "duration_minutes": null,
+          "topology": {
+            "routers": 1,
+            "switches": 2,
+            "endpoints": 4,
+            "ipv4_subnets": 2
+          },
+          "outcomes": [
+            "Router interface activation and operational status verified",
+            "Connected and local route interpretation practiced",
+            "Longest prefix match practiced",
+            "Switch hostname and configuration persistence commands practiced",
+            "Local host and gateway connectivity verified; remote connectivity demonstrated",
+            "Host and router ARP tables inspected",
+            "Switch MAC address tables compared",
+            "Inbound and outbound packet addressing and TTL examined",
+            "Incorrect default gateway troubleshooting practiced"
+          ],
+          "knowledge_gaps": [
+            "Local versus connected routes",
+            "MAC address learning across routed boundaries",
+            "Outgoing Ethernet destination MAC identification",
+            "Independent IOS interface IP address configuration"
+          ],
+          "limitations": [
+            "Interface IP addresses were already assigned before explicit IOS configuration practice",
+            "Final restored gateway, final remote ping results and saved Packet Tracer project were not explicitly confirmed",
+            "No independent overall lab score assigned"
+          ]
+        }
       ],
-      "duration_minutes": null
+      "knowledge_gaps": [
+        "Consistent remote ARP and next hop determination",
+        "Subnetting arithmetic and answer verification",
+        "Two-tier versus three-tier architecture terminology",
+        "Independent Cisco IOS configuration",
+        "Long-term retention"
+      ],
+      "planned_duration_minutes": 180,
+      "next_session": {
+        "week": 1,
+        "day": 3,
+        "date": "2026-12-07",
+        "planned_duration_minutes": 120,
+        "topics": [
+          "Spaced retention",
+          "Subnetting",
+          "TCP and UDP fundamentals",
+          "Physical interfaces and cabling",
+          "Independent CLI configuration",
+          "Knowledge assessment"
+        ]
+      }
     }
   ]
 }
