@@ -105,49 +105,7 @@
           "percent": 90,
           "correct": 9,
           "total": 10,
-          "first_attempt": true,
-          "competencies": [
-            {
-              "topic": "Routers and Layer 2/3 switches",
-              "result": "correct"
-            },
-            {
-              "topic": "Next-generation firewalls and IPS",
-              "result": "correct"
-            },
-            {
-              "topic": "Wireless access points and controllers",
-              "result": "correct"
-            },
-            {
-              "topic": "Endpoints, servers and PoE",
-              "result": "correct"
-            },
-            {
-              "topic": "Three-tier architecture",
-              "result": "correct"
-            },
-            {
-              "topic": "Two-tier architecture",
-              "result": "review"
-            },
-            {
-              "topic": "Spine-leaf architecture",
-              "result": "correct"
-            },
-            {
-              "topic": "WAN architecture",
-              "result": "correct"
-            },
-            {
-              "topic": "SOHO architecture",
-              "result": "correct"
-            },
-            {
-              "topic": "On-premises and cloud architectures",
-              "result": "correct"
-            }
-          ]
+          "first_attempt": true
         }
       ],
       "pending": [
