@@ -255,6 +255,226 @@
       "session_end_local": "11:00",
       "session_timezone": "America/Chicago",
       "duration_notes": "Approximate elapsed session window based on learner-recalled start time and time of record update, not a verified assessment finish time. Includes breaks, progress tracking setup and record updates. Active study duration remains unknown."
+    },
+    {
+      "week": 1,
+      "day": 3,
+      "date": "2026-12-07",
+      "status": "completed",
+      "blocks_planned": 6,
+      "blocks_completed": 6,
+      "source": "Day 3 study conversation, learner confirmations and saved cumulative quiz state",
+      "assessments": [
+        {
+          "type": "retention",
+          "correct": 3,
+          "total": 5,
+          "percent": 60,
+          "first_attempt": true,
+          "notes": "Missed remote ARP target and source MAC learning."
+        },
+        {
+          "type": "practice",
+          "topic": "Subnetting",
+          "correct": 9,
+          "total": 10,
+          "percent": 90,
+          "first_attempt": true,
+          "notes": "Missed subnet count once; subsequent subnet count correct. Speed unmeasured."
+        },
+        {
+          "type": "knowledge_check",
+          "topic": "TCP and UDP fundamentals",
+          "correct": 5,
+          "total": 5,
+          "percent": 100,
+          "first_attempt": true
+        },
+        {
+          "type": "practice",
+          "topic": "Application protocols and port numbers",
+          "correct": 8,
+          "total": 10,
+          "percent": 80,
+          "first_attempt": true,
+          "target_percent": 90,
+          "notes": "Previously reported in session; original item-level widget state not available at close. Reported gaps: DHCP port direction and Syslog."
+        },
+        {
+          "type": "knowledge_check",
+          "topic": "Physical interfaces and cabling",
+          "correct": 4,
+          "total": 5,
+          "percent": 80,
+          "first_attempt": true,
+          "notes": "Missed increasing CRC error troubleshooting."
+        },
+        {
+          "type": "knowledge_check",
+          "topic": "Packet Tracer lab concepts",
+          "correct": 4,
+          "total": 5,
+          "percent": 80,
+          "first_attempt": true,
+          "notes": "One source MAC learning miss; excludes subsequent targeted remediation and three troubleshooting predictions."
+        },
+        {
+          "type": "remediation",
+          "topic": "Source MAC learning",
+          "correct": 1,
+          "total": 1,
+          "percent": 100,
+          "first_attempt": true
+        },
+        {
+          "type": "knowledge_check",
+          "topic": "Connectivity troubleshooting predictions",
+          "correct": 3,
+          "total": 3,
+          "percent": 100,
+          "first_attempt": true
+        },
+        {
+          "type": "cumulative",
+          "topic": "Week 1 network fundamentals",
+          "correct": 17,
+          "total": 20,
+          "percent": 85,
+          "first_attempt": true,
+          "target_percent": 90,
+          "duration_minutes": null,
+          "planned_duration_minutes": 20,
+          "domains": [
+            {
+              "topic": "ARP and packet forwarding",
+              "correct": 3,
+              "total": 3,
+              "first_attempt_correct": 3
+            },
+            {
+              "topic": "IPv4 subnetting",
+              "correct": 4,
+              "total": 4,
+              "first_attempt_correct": 4
+            },
+            {
+              "topic": "Network architectures",
+              "correct": 2,
+              "total": 2,
+              "first_attempt_correct": 2
+            },
+            {
+              "topic": "Physical interfaces and media",
+              "correct": 3,
+              "total": 3,
+              "first_attempt_correct": 3
+            },
+            {
+              "topic": "Ethernet switching",
+              "correct": 2,
+              "total": 2,
+              "first_attempt_correct": 2
+            },
+            {
+              "topic": "Application protocols",
+              "correct": 1,
+              "total": 2,
+              "first_attempt_correct": 1
+            },
+            {
+              "topic": "TCP fundamentals",
+              "correct": 1,
+              "total": 2,
+              "first_attempt_correct": 1
+            },
+            {
+              "topic": "Cisco IOS commands",
+              "correct": 1,
+              "total": 2,
+              "first_attempt_correct": 1
+            }
+          ],
+          "notes": "Saved quiz attempt 1 verified. Missed DHCP server-to-client port direction, zero TCP receive window, and switch MAC table show command. Topic groupings are instructional, not official exam domains."
+        }
+      ],
+      "flashcards": {
+        "topic": "Application protocols and port numbers",
+        "deck_card_count": 21,
+        "reviewed_cards": 11,
+        "latest_known": 11,
+        "latest_missed": 0,
+        "unreviewed_cards": 10,
+        "initial_review_misses": [
+          "SNMP",
+          "TFTP",
+          "SMTP"
+        ],
+        "notes": "Self-reported card ratings; not independent mastery evidence."
+      },
+      "labs": [
+        {
+          "id": "Lab03",
+          "title": "IPv4 Routing, ARP and Ethernet Switching",
+          "status": "exercises_completed",
+          "independence": "mixed_guided_and_independent",
+          "planned_duration_minutes": 30,
+          "duration_minutes": null,
+          "topology": {
+            "routers": 1,
+            "switches": 2,
+            "endpoints": 2,
+            "ipv4_subnets": 2
+          },
+          "outcomes": [
+            "First router interface configured with guidance; second independently configured and verified up/up",
+            "Correct default gateways independently identified",
+            "Local and remote connectivity verified before fault injection",
+            "Host ARP cache and switch dynamic MAC table inspected",
+            "Incorrect gateway fault predictions verified by learner",
+            "Packet Tracer project saved per learner confirmation"
+          ],
+          "knowledge_gaps": [
+            "Source MAC address learning required repeated remediation",
+            "Recall of MAC address table verification command"
+          ],
+          "limitations": [
+            "First router interface required initial instruction",
+            "Final restored connectivity and separate device startup configuration persistence not explicitly confirmed",
+            "Actual lab duration and independent overall lab score unavailable",
+            "Dynamic table clearing and repopulation output not independently confirmed"
+          ]
+        }
+      ],
+      "knowledge_gaps": [
+        "DHCP source and destination port direction",
+        "TCP advertised receive window interpretation",
+        "Cisco IOS MAC address table command recall",
+        "Spaced retention of source MAC learning and remote ARP",
+        "Subnet count fluency and unmeasured calculation speed"
+      ],
+      "pending": [],
+      "planned_duration_minutes": 120,
+      "duration_minutes": null,
+      "elapsed_duration_minutes": 88,
+      "elapsed_duration_estimated": true,
+      "session_start_local": "18:22",
+      "session_end_local": "19:50",
+      "session_timezone": "America/Chicago",
+      "duration_notes": "Approximate conversation window from session opening to post-assessment time check. Active study and individual assessment durations unknown.",
+      "next_session": {
+        "week": 1,
+        "day": 4,
+        "date": "2026-12-08",
+        "planned_duration_minutes": 120,
+        "topics": [
+          "Spaced retention and targeted remediation: DHCP direction, TCP zero window, IOS show commands, MAC learning and remote ARP",
+          "Subnetting practice with timed subnet counts",
+          "Application protocol flashcard review",
+          "IPv6 fundamentals and address types",
+          "Guided then independent IPv6 Packet Tracer configuration",
+          "Cumulative assessment and review"
+        ]
+      }
     }
   ]
 }
